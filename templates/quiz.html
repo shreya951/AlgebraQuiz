@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlgebraQuiz — Quiz</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="page-center">
+
+    <!-- Loading state -->
+    <div id="loading" class="quiz-card">
+      <p class="loading-text">Loading your quiz…</p>
+    </div>
+
+    <!-- Quiz container -->
+    <div id="quiz-container" class="quiz-card" style="display:none;">
+      <div class="progress-header">
+        <span id="progress-text" class="progress-label">Question 1 of 10</span>
+        <span id="difficulty-badge" class="difficulty-badge"></span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-fill"></div>
+      </div>
+
+      <p id="question-text" class="question-text"></p>
+
+      <div id="choices" class="choices-grid"></div>
+
+      <div id="feedback" class="feedback" style="display:none;"></div>
+
+      <div class="action-row">
+        <button id="check-btn" class="btn-primary" disabled>Check Answer</button>
+        <button id="next-btn" class="btn-secondary" style="display:none;">Next Question →</button>
+      </div>
+    </div>
+
+    <!-- Results container -->
+    <div id="results" class="quiz-card" style="display:none;"></div>
+
+  </div>
+
+  <script src="/static/js/quiz.js"></script>
+</body>
+</html>
